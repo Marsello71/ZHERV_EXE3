@@ -87,7 +87,7 @@ public class Enemy : MonoBehaviour
         mRigidBody.rotation = targetRotation;
         Vector3 newPosition = transform.position + (direction * speed * Time.fixedDeltaTime) / 2;
 
-        //mRigidBody.MovePosition(newPosition);
+        mRigidBody.MovePosition(newPosition);
 
 
     }
@@ -126,7 +126,6 @@ public class Enemy : MonoBehaviour
         {
             x = colliderSize.x,
             y = colliderSize.y,
-            //z = 1.0f / transform.localScale.y, 
             z = colliderSize.z,
         };
     }
